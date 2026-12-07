@@ -1,6 +1,6 @@
 # Bubble Pop
 
-An iOS bubble-elimination game built with **Swift** and **SwiftUI** using the **MVVM** pattern. Players tap moving bubbles to score points before the timer runs out. The game gets harder as the score grows.
+An iOS bubble-elimination game built with **Swift** and **SwiftUI** using the **MVVM** pattern. Players tap moving bubbles to score points before the timer runs out. The game gets harder as time passes.
 
 > Built independently for UTS 41889 *Application Development in the iOS Environment* (Autumn 2026).
 
@@ -10,11 +10,13 @@ An iOS bubble-elimination game built with **Swift** and **SwiftUI** using the **
 
 ## Features
 
-- **Game states:** running, paused and ended, managed in a central view model
-- **Adaptive difficulty:** a probability-based generator adjusts how often each bubble colour appears based on the player's score, and widens the bubbles' random movement range over time
+- **Game states:** a 3-second countdown, the timed game and a game-over screen, managed in a central view model
+- **Weighted bubble generation:** each colour appears with a set probability (red 40%, pink 30%, green 15%, blue 10%, black 5%), and collision checks keep bubbles from overlapping
+- **Rising difficulty:** the bubbles' random movement range widens as time passes
+- **Combo scoring:** popping the same colour twice in a row earns 1.5x points
 - **Real-time game loop:** driven by `Timer` and `ObservableObject`, with the score and remaining time updating live
 - **Animations:** smooth effects for bubbles appearing, moving and being popped
-- **Leaderboard:** the highest score is saved locally with `UserDefaults`
+- **Leaderboard:** each player's best score is saved locally with `UserDefaults`
 
 ## Tech Stack
 
@@ -48,3 +50,4 @@ The views observe the view model, so any change to the score, the timer or the b
 ## Author
 
 **Jiayu Dai** · [GitHub](https://github.com/joyyyeee)
+
