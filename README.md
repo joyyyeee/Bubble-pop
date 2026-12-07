@@ -4,7 +4,9 @@ An iOS bubble-elimination game built with **Swift** and **SwiftUI** using the **
 
 > Built independently for UTS 41889 *Application Development in the iOS Environment* (Autumn 2026).
 
-<!-- Optional: add a screenshot or GIF here, e.g. ![Gameplay](docs/gameplay.gif) -->
+<p align="center">
+  <img src="gameplay.png" alt="Gameplay" width="300">
+</p>
 
 ## Features
 
